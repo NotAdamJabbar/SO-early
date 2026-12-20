@@ -1,0 +1,2 @@
+- name: Build Quartz site
+  uses: quartz-community/action@v1.0.2
