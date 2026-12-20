@@ -1,0 +1,8 @@
+- uses: quartz-community/action@v1
+  with:
+    configuration: |
+      configuration:
+        pageTitle: My notes
+      plugins:
+        - source: "@quartz-community/graph"
+          enabled: false
