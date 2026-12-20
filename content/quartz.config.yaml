@@ -1,8 +1,9 @@
-- uses: quartz-community/action@v1
-  with:
-    configuration: |
-      configuration:
-        pageTitle: My notes
-      plugins:
-        - source: "@quartz-community/graph"
-          enabled: false
+extends: default
+configuration:
+  pageTitle: My notes
+  baseUrl: me.github.io/notes
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false # turn off a default plugin
+  - source: github:me/my-plugin # add one
+    enabled: true
