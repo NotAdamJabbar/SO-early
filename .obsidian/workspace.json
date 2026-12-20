@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "2eadbc38a4865454",
+    "type": "split",
+    "children": [
+      {
+        "id": "a7060ee81cdab854",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "acd861243a1b4a26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SHit to be shared/SHiv jame.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "SHiv jame"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "233cee290a704d7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0111cf72f9657408",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7149692521011aa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0b5ab6991a1cd227",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#Periodic/Daily",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "33a721eb449fbc00",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "66949f6ce58adfac",
+    "type": "split",
+    "children": [
+      {
+        "id": "d795b0296e176de0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d225eb235eb7256",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Journal/Periodic Notes/Daily/2026-07-21.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2026-07-21"
+            }
+          },
+          {
+            "id": "0884b4a861e61b34",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c14dc2b20a48ce2e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Journal/Periodic Notes/Daily/2026-07-21.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2026-07-21"
+            }
+          },
+          {
+            "id": "21f5ea62f6a383fd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-ghost",
+              "title": "all-properties"
+            }
+          },
+          {
+            "id": "33467d507f00fec4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Journal/Periodic Notes/Daily/2026-07-21.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2026-07-21"
+            }
+          },
+          {
+            "id": "82b0a896542c6561",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "acd861243a1b4a26",
+  "lastOpenFiles": [
+    "SHit to be shared/SHiv jame.md",
+    "SHit to be shared/Jane!.md",
+    "SHit to be shared",
+    "Journal/Periodic Notes/Daily/2026-12-20.md",
+    "Journal/Periodic Notes/Daily/2026-12-18.md",
+    "Networking/Apply&LinkedIN/Ireland Companies.md",
+    "Networking/Apply&LinkedIN",
+    "Networking/Events to check out.md",
+    "Networking/Places Applied To.md",
+    "Projects/THAW/THAW Systems Outline.canvas",
+    "Journal/Periodic Notes/Daily/2026-12-14.md",
+    "Journal/Periodic Notes/Daily/2026-12-07.md",
+    "Random Notes/Cicada tech stuff.md",
+    "Random Notes/Game Assets.md",
+    "Projects/THAW Stuff/THAW Game Feel.md",
+    "Journal/Recipies/Mexican Night.md",
+    "Journal/Recipies/Garlic Butter.md",
+    "Journal/Recipies/Baba’s Organ Breakfast.md",
+    "Indecies/Dev Notes Index.md",
+    "Indecies/Cooking Index.md",
+    "Indecies/Habbit Tracker.canvas",
+    "Indecies/Home.canvas",
+    "Indecies/Home Page.md",
+    "Indecies/SMART Goals Index.md",
+    "Indecies/To Do Index.md",
+    "Indecies/Vault Organization Index.md",
+    "Journal/Recipies/Salsa.md",
+    "Misc/Tags/Periodic Tag.md",
+    "Journal/Recipies/Tuna spread.md",
+    "Journal/Recipies/Spaghetti Bolognese.md",
+    "Networking",
+    "Misc/Pictures/IMG_1389.png",
+    "Misc/Pictures/Pasted image 20250306130546.png",
+    "Untitled.canvas",
+    "Untitled.base",
+    "Projects/THAW Stuff",
+    "Journal/Recipies/Untitled",
+    "Random Notes",
+    "Misc/Pictures",
+    "Projects/Giant Traffic",
+    "Journal/Game Dev Resources",
+    "Projects/Ultimate Tag/Graphic Design Board.canvas"
+  ]
+}
